@@ -210,6 +210,7 @@ export type ReviewScreenshot = {
 // source: "whatsapp" | "facebook"
 export const reviewScreenshots: ReviewScreenshot[] = [
   { src: "/assets/reviews/facebook-post-1.png", source: "facebook", alt: 'המלצת שלי בן זקן על זואי פייסחוב — "ידיי זהב ומפנקת פשוט חלום"' },
+  { src: "/assets/reviews/whatsapp-image-3.png", source: "whatsapp", alt: "המלצת לקוחה מוואטסאפ — מציינת שהעור מרגיש נעים וזוהר יותר כבר מהטיפול הראשון" },
   { src: "/assets/reviews/whatsapp-image-1.png", source: "whatsapp", alt: "המלצת לקוחה ברוסית על טיפול הפנים — מציינת מקצועיות, גישה אישית ותוצאות מרעננות" },
   { src: "/assets/reviews/whatsapp-image-2.png", source: "whatsapp", alt: "המלצת לקוחה מוואטסאפ — מציינת שהכי מומלץ ומודה מכל הלב" },
   { src: "/assets/reviews/text-review-1.png", source: "whatsapp", alt: "המלצת לקוחה ותיקה ברוסית — מציינת מקצועיות גבוהה, תוצאות ועור יפה" },
